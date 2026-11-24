@@ -1,4 +1,4 @@
-package lld.lru;
+package lld.cache;
 
 import java.util.HashMap;
 import java.util.Map;
