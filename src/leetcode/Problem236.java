@@ -60,13 +60,15 @@ public class Problem236 {
             return root;
         }
 
-        TreeNode left = lowestCommonAncestor(root.left, p, q);
-        TreeNode right = lowestCommonAncestor(root.right, p, q);
+        TreeNode leftAns = lowestCommonAncestor(root.left, p, q);
+        TreeNode rightAns = lowestCommonAncestor(root.right, p, q);
 
-        if (left != null && right != null) {
-            return root;
+        if (leftAns == null) {
+            return rightAns;
+        } else if (rightAns == null) {
+            return leftAns;
         }
 
-        return (left != null) ? left : right;
+        return root;
     }
 }
